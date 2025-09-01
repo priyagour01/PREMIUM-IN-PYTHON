@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Slider</title>
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      color: #333;
+      padding: 40px;
+    }
+
+    .car-swiper {
+      width: 100%;
+      height: auto;
+      padding: 40px 0 70px; /* नीचे space दिया ताकि pagination दिखे */
+      position: relative;
+    }
+
+    .car-slide {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .car-slide:hover {
+      transform: translateY(-10px);
+    }
+
+    .car-img {
+      width: 100%;
+      height: 180px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+
+    h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .stars {
+      color: #f5a623;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 15px;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .price span {
+      font-size: 14px;
+      font-weight: normal;
+      color: #555;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border: 1px solid #333;
+      border-radius: 25px;
+      font-size: 14px;
+      text-decoration: none;
+      color: #333;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #333;
+      color: #fff;
+    }
+
+    /* Custom Pagination */
+    .car-pagination {
+      display: flex;
+      justify-content: center; /* बीच में align */
+      margin-top: 20px;
+    }
+
+    .car-pagination-bullet {
+      width: 25px;
+      height: 25px;
+      text-align: center;
+      line-height: 25px;
+      font-size: 14px;
+      color: #000;
+      opacity: 1;
+      background: #ddd;
+      margin: 0 5px;
+      border-radius: 50%;
+      display: inline-block;
+      cursor: pointer;
+    }
+
+    .car-pagination-bullet-active {
+      background: #333;
+      color: #fff;
+    }
+
+    /* Custom Arrows */
+    .car-next, .car-prev {
+      color: #333;
+      font-weight: bold;
+      font-size: 28px;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 10;
+      cursor: pointer;
+      transition: 0.3s;
+      background: #fff;
+      border-radius: 50%;
+      width: 45px;
+      height: 45px;
+      text-align: center;
+      line-height: 45px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    .car-next:hover, .car-prev:hover {
+      background: #333;
+      color: #fff;
+    }
+
+    .car-next {
+      right: 10px;
+    }
+
+    .car-prev {
+      left: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Swiper -->
+  <div class="swiper car-swiper">
+    <div class="swiper-wrapper">
+      
+      <!-- Slide 1 -->
+      <div class="swiper-slide car-slide">
+        <img src="https://pngimg.com/uploads/range_rover/range_rover_PNG65.png" alt="Range Rover" class="car-img">
+        <h3>Range Rover Evoque</h3>
+        <div class="stars">★★★★★</div>
+        <p>Lorem ipsum dolor sit do amet, elit sed, adipiscing</p>
+        <div class="price">$180 <span>/ Per hour</span></div>
+        <a href="#" class="btn">+ MORE DETAILS</a>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="swiper-slide car-slide">
+        <img src="https://pngimg.com/uploads/porsche/porsche_PNG10602.png" alt="Porsche" class="car-img">
+        <h3>Porsche Taycan Sport</h3>
+        <div class="stars">★★★★★</div>
+        <p>Lorem ipsum dolor sit do amet, elit sed, adipiscing</p>
+        <div class="price">$180 <span>/ Per hour</span></div>
+        <a href="#" class="btn">+ MORE DETAILS</a>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="swiper-slide car-slide">
+        <img src="https://pngimg.com/uploads/bentley/bentley_PNG17.png" alt="Rolls Royce" class="car-img">
+        <h3>Rolls Royce Ghost 3</h3>
+        <div class="stars">★★★★★</div>
+        <p>Lorem ipsum dolor sit do amet, elit sed, adipiscing</p>
+        <div class="price">$120 <span>/ Per hour</span></div>
+        <a href="#" class="btn">+ MORE DETAILS</a>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="swiper-slide car-slide">
+        <img src="https://pngimg.com/uploads/mercedes/mercedes_PNG80218.png" alt="Mercedes" class="car-img">
+        <h3>Mercedes Benz</h3>
+        <div class="stars">★★★★★</div>
+        <p>Lorem ipsum dolor sit do amet, elit sed, adipiscing</p>
+        <div class="price">$200 <span>/ Per hour</span></div>
+        <a href="#" class="btn">+ MORE DETAILS</a>
+      </div>
+
+    </div>
+
+    <!-- Custom Pagination -->
+    <div class="car-pagination"></div>
+
+    <!-- Custom Arrows -->
+    <div class="car-next">›</div>
+    <div class="car-prev">‹</div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script>
+    var swiper = new Swiper(".car-swiper", {
+      slidesPerView: 3,
+      spaceBetween: 30,
+      loop: true,
+      grabCursor: true,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".car-pagination",
+        clickable: true,
+        bulletClass: "car-pagination-bullet",
+        bulletActiveClass: "car-pagination-bullet-active",
+        renderBullet: function (index, className) {
+          return '<span class="' + className + '">' + (index + 1) + "</span>";
+        },
+      },
+      navigation: {
+        nextEl: ".car-next",
+        prevEl: ".car-prev",
+      },
+      breakpoints: {
+        320: { slidesPerView: 1, spaceBetween: 10 },
+        768: { slidesPerView: 2, spaceBetween: 20 },
+        1024: { slidesPerView: 3, spaceBetween: 30 }
+      }
+    });
+  </script>
+
+</body>
+</html>

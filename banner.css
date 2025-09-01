@@ -1,0 +1,109 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+    }
+
+    .banner {
+      width: 100%;
+      height: 100vh;
+      background: url("car.jpg") no-repeat center center/cover;
+      position: relative;
+    }
+
+    .overlay {
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.4);
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      padding-left: 50px;
+    }
+
+    .banner-content h1 {
+      font-size: 40px;
+      line-height: 1.3;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .contact {
+      display: flex;
+      align-items: center;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .contact .icon {
+      font-size: 22px;
+      margin-right: 10px;
+    }
+
+    /* ---- Small Dialog ---- */
+    .popup {
+      display: none;
+      position: absolute;
+      top: 80px;   /* screen ke top se thoda neeche */
+      left: 50%;
+      transform: translateX(-50%);
+      background: #fff;
+      color: #333;
+      width: 480px;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      z-index: 1000;
+    }
+
+    .popup p {
+      font-size: 15px;
+      margin-bottom: 15px;
+    }
+
+    .popup label {
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+      gap: 5px;
+    }
+
+    .popup-buttons {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .popup-buttons button {
+      padding: 8px 18px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .ok-btn {
+      background: #e4d392;
+      color: #333;
+    }
+
+    .cancel-btn {
+      background: #666;
+      color: #fff;
+    }
+
+    .ok-btn:hover {
+      background: #d6c37e;
+    }
+
+    .cancel-btn:hover {
+      background: #555;
+    }

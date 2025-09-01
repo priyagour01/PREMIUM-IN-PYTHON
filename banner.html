@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="banner.css">
+</head>
+<body>
+    
+<!-- Banner Section -->
+  <section class="banner">
+    <div class="overlay">
+      <div class="banner-content">
+        <h1>Save Money With<br>Our Rental</h1>
+        <div class="contact" id="openPopup">
+          <i class="icon">🎧</i>
+          <span>Phone: (012) 345 6789 0123</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popup Box -->
+  <div class="popup" id="myPopup">
+    <p>https://luxedrive.qodeinteractive.com wants to open this application.</p>
+    <label><input type="checkbox"> Always allow luxedrive.qodeinteractive.com to open links of this type in the associated app</label>
+    <div class="popup-buttons">
+      <button class="ok-btn" onclick="closePopup()">Open Pick an app</button>
+      <button class="cancel-btn" onclick="closePopup()">Cancel</button>
+    </div>
+  </div>
+
+  <script>
+    const popup = document.getElementById("myPopup");
+    const openBtn = document.getElementById("openPopup");
+
+    openBtn.onclick = function() {
+      popup.style.display = "block";
+    }
+
+    function closePopup() {
+      popup.style.display = "none";
+    }
+  </script>
+</body>
+</html>
